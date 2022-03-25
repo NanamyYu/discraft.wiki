@@ -1,14 +1,12 @@
-## Algorithm
-![photo_2022-03-09_00-01-22](https://user-images.githubusercontent.com/75086807/157324451-8d9dcb31-0cce-4572-919e-1c5940a8f414.jpg)
+## Authorizer
+![изображение](https://user-images.githubusercontent.com/75086807/160196815-a6f3c49e-9597-426e-87a0-4343cf6126d8.png)
 
 ## Console
-![photo_2022-03-09_00-01-24](https://user-images.githubusercontent.com/75086807/157324523-167cb4b8-8126-4525-8e49-65a0a4763429.jpg)
+![изображение](https://user-images.githubusercontent.com/75086807/160196971-8f9a6205-2a5e-4c60-bf09-0c19b265af18.png)
 
 ## Discord bot
-![photo_2022-03-09_00-01-25](https://user-images.githubusercontent.com/75086807/157324495-f1032304-0a5e-475c-9779-97005c165804.jpg)
+![изображение](https://user-images.githubusercontent.com/75086807/160197134-f544f05c-01cb-43ab-af0d-d2dd060f04ee.png)
 
 ## User
-![photo_2022-03-09_00-03-24](https://user-images.githubusercontent.com/75086807/157324663-c44be705-3dda-4e62-80f6-5bca7ef153dd.jpg)
+![изображение](https://user-images.githubusercontent.com/75086807/160196524-43ac722a-c35e-4e86-9371-48b5465fd24d.png)
 
-## Registered and general users
-![photo_2022-03-09_00-01-26](https://user-images.githubusercontent.com/75086807/157324679-30179ea6-8b80-4e43-82e2-da6f8361dc23.jpg)
